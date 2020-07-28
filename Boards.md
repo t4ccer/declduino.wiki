@@ -1,0 +1,1 @@
+For now, only supported board is esp32. More will by added soon.
