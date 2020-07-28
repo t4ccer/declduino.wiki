@@ -1,1 +1,0 @@
-copyright by t4ccer
