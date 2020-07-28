@@ -5,5 +5,6 @@ Declduino uses mqtt to communication so to use declduino for your IOT devices yo
 - Create .yaml file with your board description (examples are in /examples/ folder)
 - Run `declduino your-file.yaml`
 - Compile outputted .ino file. You can use Arduino IDE or Arduino CLI for that
-- Upload binary to your board
+- Upload binary to your board  
+
 In future there will be docker image that can handle all these steps
