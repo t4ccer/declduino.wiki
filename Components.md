@@ -17,3 +17,7 @@ pin: number # required
 reporters: # optional
 - # reporters are described in Reporters wiki page
 ```
+### Available reporters:
+- `on-change`
+- `on-time`
+
