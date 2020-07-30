@@ -2,7 +2,7 @@ declduino is a declarative way to create arudino-based IOT devices. declduino tr
 
 Declduino uses mqtt to communication so to use declduino for your IOT devices you must have mqtt server
 ## Usage
-- Create .yaml file with your board description (examples are in /examples/ folder). Yaml file schema is described [here](Yaml file schema)
+- Create .yaml file with your board description (examples are in /examples/ folder). Yaml file schema is described [here](wiki/Yaml-file-schema)
 - Run `declduino your-file.yaml`
 - Compile outputted .ino file. You can use Arduino IDE or Arduino CLI for that
 - Upload binary to your board  
