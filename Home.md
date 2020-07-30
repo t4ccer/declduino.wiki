@@ -18,6 +18,7 @@ In future there will be docker image that can handle all these steps
 - `arduino-cli core update-index`
 - `arduino-cli core install esp32:esp32`
 - `arduino-cli lib install PubSubClient`
+- When component requires additional library install it with `arduino-cli lib install <lib-name>`
 ### espota.py
 - Install `python3`
 - Download [espota.py script](https://github.com/esp8266/Arduino/blob/master/tools/espota.py)
