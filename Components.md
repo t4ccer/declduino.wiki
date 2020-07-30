@@ -8,7 +8,9 @@ pin: number # required
 ```
 ### Control topic
 - declduino/`device-name`/`component-name`/  
-After receiving `'1'` will set output pin to `HIGH`, after receiving `'0'` will set output pin to `LOW`.
+After receiving `'1'` will set output pin to `HIGH`.  
+After receiving `'0'` will set output pin to `LOW`.  
+After receiving `'s'` will switch output pin state.
 
 
 
