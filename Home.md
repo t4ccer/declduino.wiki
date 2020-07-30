@@ -8,3 +8,16 @@ Declduino uses mqtt to communication so to use declduino for your IOT devices yo
 - Upload binary to your board  
 
 In future there will be docker image that can handle all these steps
+
+## Enviroment configuration
+### arduino-cli configuration
+- Install arduino-cli following official [guide](https://arduino.github.io/arduino-cli/installation/)
+- Run `arduino-cli config init`
+- Add custom board url to board manager (File should be in `~.arduino15/arduino-cli.yaml`):
+    - For ESP32 add `https://dl.espressif.com/dl/package_esp32_index.json`
+- `arduino-cli core update-index`
+- `arduino-cli core install esp32:esp32`
+- `arduino-cli lib install PubSubClient`
+### espota.py
+- Install `python3`
+- Download [espota.py script](https://github.com/esp8266/Arduino/blob/master/tools/espota.py)
