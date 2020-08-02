@@ -39,5 +39,7 @@ name: string # required
 pin: number # required
 ```
 ### Control topic
-- declduino/`device-name`/`component-name`/  
-  Message body should contains 2-digit hex number (ex. `a7`). Number have to be padded with leading zero (ex. `04`).
+- declduino/`device-name`/`component-name`/pwm  
+  Topic that controls pwm output. Message body should contain decimal number in range 0-255.
+- declduino/`device-name`/`component-name`/mode  
+  Topic that if pin should output pwm or not. Message body should contain `'1'` or `'0'`.
