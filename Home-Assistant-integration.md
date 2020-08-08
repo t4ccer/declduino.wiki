@@ -23,3 +23,4 @@ light:
     payload_on: "1"
     payload_off: "0"
 ```
+## PWM output
