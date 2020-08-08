@@ -43,3 +43,6 @@ pin: number # required
   Topic that controls pwm output. Message body should contain decimal number in range 0-255.
 - declduino/`device-name`/`component-name`/mode  
   Topic that if pin should output pwm or not. Message body should contain `'1'` or `'0'`.
+
+## DS18b20
+Not finished yet. Documentation will be available after finishing it
