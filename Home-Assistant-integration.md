@@ -24,3 +24,13 @@ light:
     payload_off: "0"
 ```
 ## PWM output
+```yaml
+light:
+  - platform: mqtt
+    name: <Your-custom-name>
+    unique_id: <device-name>_<component-name>
+    payload_on: "1"
+    payload_off: "0"
+    command_topic: "declduino/<device-name>/<component-name>/mode"
+    brightness_command_topic: "declduino/<device-name>/<component-name>/pwm"
+```
