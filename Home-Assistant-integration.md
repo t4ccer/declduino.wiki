@@ -2,7 +2,7 @@
 - Add MQTT integration. Guide [here](https://www.home-assistant.io/integrations/mqtt/).
 
 # Components
-I am planning to add auto generation for `configuration.yaml` file, but for now you have to add components yourself.
+`declduino` now provides **beta** support for home assistant `configuration.yaml` file generation. Run `declduino hass -h` for more info.
 ## Digital Input
 ```yaml
 binary_sensor:
